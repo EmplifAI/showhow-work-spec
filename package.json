@@ -1,0 +1,39 @@
+{
+  "name": "@emplifai/showhow-work-spec",
+  "version": "0.1.0",
+  "description": "An open format and dependency-free toolkit for versioned, safety-aware work instructions.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "private": false,
+  "exports": "./src/index.js",
+  "bin": {
+    "showhow-work-spec": "./bin/showhow-work-spec.js"
+  },
+  "files": [
+    "bin/",
+    "schema/",
+    "src/",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node ./bin/showhow-work-spec.js validate ./examples/assembly.json"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EmplifAI/showhow-work-spec.git"
+  },
+  "keywords": [
+    "ai",
+    "work-instructions",
+    "standard-work",
+    "manufacturing",
+    "safety",
+    "json-schema"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "work-spec-v1",
+  "process_id": "demo-widget-assembly",
+  "name": "Demo widget assembly",
+  "goal": "Assemble one sample widget and verify its fit.",
+  "applicability": {
+    "sites": ["training-bench"],
+    "product_variants": ["sample-a"]
+  },
+  "preconditions": ["The work surface is clear."],
+  "steps": [
+    {
+      "step_key": "prepare-parts",
+      "order": 1,
+      "action_canonical": "prepare_components",
+      "human_instruction": "Place the two sample parts on the marked work area.",
+      "points": ["Keep both alignment marks visible."],
+      "cautions": [],
+      "objects": ["sample part A", "sample part B"],
+      "tools": [],
+      "start_conditions": ["Both parts are present."],
+      "completion_conditions": ["Both parts are inside the marked area."],
+      "quality_checks": ["No visible damage is present."],
+      "safety_constraints": ["Stop if either part has a sharp damaged edge."],
+      "expected_duration_ms": 5000,
+      "exceptions": [],
+      "recovery_actions": ["Replace a damaged sample part."],
+      "timing": { "status": "timed", "start_sec": 0, "end_sec": 5 }
+    },
+    {
+      "step_key": "join-parts",
+      "order": 2,
+      "action_canonical": "join_components",
+      "human_instruction": "Align the marks and press the parts together by hand.",
+      "points": ["Apply even pressure."],
+      "cautions": ["Keep fingers away from the closing seam."],
+      "objects": ["sample part A", "sample part B"],
+      "tools": [],
+      "start_conditions": ["The alignment marks face each other."],
+      "completion_conditions": ["The seam is closed on all sides."],
+      "quality_checks": ["The assembled sample does not separate under a light pull."],
+      "safety_constraints": ["Do not use a damaged part."],
+      "expected_duration_ms": 7000,
+      "exceptions": ["The parts do not align."],
+      "recovery_actions": ["Separate the parts, inspect the marks, and retry once."],
+      "timing": { "status": "timed", "start_sec": 5, "end_sec": 12 }
+    }
+  ],
+  "success_criteria": ["The sample remains assembled after a light pull."],
+  "quality_constraints": ["The seam is visually even."],
+  "safety_constraints": ["Use only undamaged training parts."],
+  "forbidden_actions": ["Do not use tools to force the parts together."],
+  "escalation_conditions": ["Stop and ask a supervisor if the parts do not align after one retry."]
+}
