@@ -11,15 +11,15 @@ notes or transcripts into a first-pass work spec.
 Turn real work videos into AI-assisted work analysis and visual work
 instructions with the production service:
 
-- **SHOWHOW:** [https://showhow.emplif.ai/](https://showhow.emplif.ai/)
+- **SHOWHOW:** [Try the production service](https://showhow.emplif.ai/?src=github-oss)
 - **How the manufacturing AI agent works:**
-  [Recursive improvement with human approval](https://showhow.emplif.ai/manufacturing-ai-agent/)
+  [Recursive improvement with human approval](https://showhow.emplif.ai/manufacturing-ai-agent/?src=github-oss)
 - **Implementation support:** We can help with evaluation, local setup,
   self-hosted or on-premises deployment planning, and integration with your
   workflow. [Contact EmplifAI](https://emplif.ai/contact)
 
 日本語での導入相談にも対応しています。作業動画からの手順書作成をすぐに試す場合は
-[SHOWHOW本番サービス](https://showhow.emplif.ai/)へ。ローカル環境の立ち上げ支援、
+[SHOWHOW本番サービス](https://showhow.emplif.ai/?src=github-oss)へ。ローカル環境の立ち上げ支援、
 オンプレミス構成、既存システムとの連携については
 [お問い合わせフォーム](https://emplif.ai/contact)からご相談ください。
 
