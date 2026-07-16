@@ -12,6 +12,8 @@ Turn real work videos into AI-assisted work analysis and visual work
 instructions with the production service:
 
 - **SHOWHOW:** [https://showhow.emplif.ai/](https://showhow.emplif.ai/)
+- **How the manufacturing AI agent works:**
+  [Recursive improvement with human approval](https://showhow.emplif.ai/manufacturing-ai-agent/)
 - **Implementation support:** We can help with evaluation, local setup,
   self-hosted or on-premises deployment planning, and integration with your
   workflow. [Contact EmplifAI](https://emplif.ai/contact)
